@@ -52,3 +52,7 @@ It then closes itself without modifying the original NOOK application or its lib
 ## Disclaimer
 
 This is an unofficial, independent project and is not affiliated with Barnes & Noble or NOOK.
+
+## Screenshot
+
+<img src="screenshots/launcher.png" width="350" alt="NOOK Library in E-Ink Launcher">
